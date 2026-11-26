@@ -23,12 +23,12 @@
   /* базовый сброс, который в артефакте давал скелет платформы */
   html, body { margin: 0; }
   img { max-width: 100%; }
-  /* Layout: одна колонка ~760px на бумажном фоне digesta; кейсы — белые карточки, метки — моно заглавными. */
+  /* Layout: одна колонка ~760px на бумажном фоне; кейсы — белые карточки, метки — моно заглавными. */
   :root {
     --paper: #faf9f6; --card: #ffffff; --ink: #1a1916; --ink2: #3d3a33; --muted: #69655d; --faint: #716e64;
     --border: #e8e4da; --rowline: #f2efe8; --track: #e7e3d9; --blue: #2c6bdf; --blue-tint: #f2f6fe;
     --cover-bg: #2f3d4c; --cover-ink: #e9eef3;
-    /* фирменные цвета digesta: акцент «Итогов дня» и полоса роликов «Сюжет дня» */
+    /* акцентные цвета */
     --teal: #12a594; --teal-ink: #0d7d70; --mint-tint: #e4f3ef; --mint: #cfe9e4; --sand: #f1d9b8; --peach: #f0b49f;
     --sans: "Golos Text", system-ui, -apple-system, "Segoe UI", sans-serif;
     --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
@@ -179,7 +179,6 @@
 <section class="about" id="about">
   <h2>Обо мне</h2>
   <p>15+ лет опыта в медиа и коммуникациях: журналистика, PR, внутриком и управление цифровыми продуктами в корпорациях (ИНК, En+, Транснефть).</p>
-  <p>Сейчас вместе с партнёром работаю над проектом новостного ИИ-агрегатора digesta.news (сайт и Telegram-бот). Моя роль — продукт, тексты, продвижение.</p>
   <p>Ищу работу, где нужно запускать новые проекты и направления: редакцию, контент и продвижение, продукт.</p>
   <div class="nums">
     <div class="num"><b>15+</b><span>лет в медиа и коммуникациях</span></div>
@@ -193,19 +192,6 @@
   <h2>Кейсы</h2>
   <div class="cases">
 
-  <article class="case" id="case-digesta">
-    <div class="case-head"><h3>digesta.news</h3><span class="when">2026 — сейчас</span></div>
-    <div class="tags"><span class="tag">продукт</span><span class="tag">контент</span><span class="tag">продвижение</span></div>
-    <div class="row"><span class="label">Задача</span><div>Вдвоём с партнёром запустить ИИ-сервис новостей: он собирает событие из сотен источников и показывает, где издания сходятся, а где расходятся.</div></div>
-    <div class="row"><span class="label">Что делала я</span><div><ul>
-      <li>Продукт: приоритеты, пользовательские сценарии, онбординг новых читателей. Разработка — на партнёре.</li>
-      <li>Позиционирование, голос продукта и все тексты.</li>
-      <li>Продвижение: блог с разборами на 5 языках, X на двух языках, тесты Telegram Ads, статьи на vc.ru, рассылки и квизы в боте; UTM-метки от источника до онбординга.</li>
-      <li>Аналитика воронки и удержания — и решения по ней.</li>
-    </ul></div></div>
-    <div class="row"><span class="label">Результат</span><div>Работающий продукт на <b>5 языках</b> (RU, EN, FR, ES, PT) — с сайтом и ботом в Telegram; работает с августа 2026. <b>150+</b> активных пользователей.</div></div>
-    <div class="row"><span class="label">Посмотреть</span><div><a href="https://digesta.news" target="_blank" rel="noopener">digesta.news</a> · <a href="https://digesta.news/ru/blog" target="_blank" rel="noopener">блог с разборами</a> · <a href="https://www.instagram.com/digesta_news/" target="_blank" rel="noopener">Instagram</a> · <a href="https://x.com/digesta_news_en" target="_blank" rel="noopener">X на английском</a></div></div>
-  </article>
 
   <article class="case" id="case-brif">
     <div class="case-head"><h3>Байкальский риск-форум</h3><span class="when">2017–2025</span></div>
@@ -253,8 +239,6 @@
 
   <p class="label shelf-title">Пишу сейчас</p>
   <ul class="list">
-    <li><a href="https://digesta.news/ru/blog/zero-patient" target="_blank" rel="noopener">Нулевой пациент</a><span class="what">блог digesta · 2026</span></li>
-    <li><a href="https://digesta.news/ru/blog/boring-truth" target="_blank" rel="noopener">Истина где-то рядом</a><span class="what">блог digesta · 2026</span></li>
     <li><a href="https://www.linkedin.com/posts/ekaterina-arbuzova_within-an-hour-of-the-flydubai-incident-share-7515983695543959552-CjrD/" target="_blank" rel="noopener">Within an hour of the flydubai incident…</a><span class="what">LinkedIn · en</span></li>
     <li><a href="https://www.linkedin.com/posts/ekaterina-arbuzova_i-spent-all-of-2023-working-remotely-from-share-7518147336909537280-Xark/" target="_blank" rel="noopener">I spent all of 2023 working remotely…</a><span class="what">LinkedIn · en</span></li>
   </ul>
@@ -306,7 +290,6 @@
 <section id="path">
   <h2>Карьера</h2>
   <ul class="path">
-    <li><span class="y">2026 — сейчас</span><span><b>digesta.news</b> — сооснователь: продукт, тексты, продвижение</span></li>
     <li><span class="y">2021 — сейчас</span><span><b>Иркутская нефтяная компания</b> — руководитель направления внутренних коммуникаций</span></li>
     <li><span class="y">2020–2021</span><span><b>En+ Group</b> — PR-консультант девелоперских проектов</span></li>
     <li><span class="y">2014–2021</span><span><b>Иркутская нефтяная компания</b> — внешний PR</span></li>
